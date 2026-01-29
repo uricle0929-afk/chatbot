@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>웹서버 주소 받기 | 뉴스 요약 챗봇</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      background: #0a0a0d;
+      color: #e8e8ec;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .card {
+      max-width: 480px;
+      background: #12121a;
+      border: 1px solid #252530;
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { font-size: 1.35rem; margin-bottom: 1rem; }
+    p { color: #7a7a8c; line-height: 1.6; margin-bottom: 1rem; font-size: 0.95rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.75rem 1.25rem;
+      background: #00d4aa;
+      color: #0a0a0d;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #00e6b8; }
+    .url-box {
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      background: #1a1a22;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: #00d4aa;
+      word-break: break-all;
+    }
+    .back { margin-top: 1.5rem; }
+    .back a { color: #7a7a8c; text-decoration: none; font-size: 0.9rem; }
+    .back a:hover { color: #00d4aa; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🌐 웹서버 주소 바로 받기</h1>
+    <p>아래 방법 중 하나로 <strong>공개 접속 주소</strong>를 받을 수 있습니다. (start-server.bat 실행 없이)</p>
+
+    <p><strong>방법 1 – Netlify (가장 빠름)</strong></p>
+    <p>아래 버튼을 누르면 Netlify Drop 페이지로 이동합니다. 이 프로젝트 <strong>폴더 전체</strong>를 드래그해서 올리면 곧바로 공개 URL이 생성됩니다.</p>
+    <a href="https://app.netlify.com/drop" target="_blank" rel="noopener" class="btn">Netlify Drop으로 주소 생성 →</a>
+    <p class="url-box">생성 예: https://xxxx-xxxx.netlify.app</p>
+
+    <p style="margin-top: 1.5rem;"><strong>방법 2 – 로컬에서 공개 URL 생성 (Node.js 필요)</strong></p>
+    <p>프로젝트 폴더에서 <strong>get-public-url.bat</strong> 을 더블클릭하면 터널이 켜지고, 곧바로 공개 주소가 터미널에 표시됩니다.</p>
+    <p class="url-box">표시 예: https://xxxx.loca.lt</p>
+
+    <div class="back"><a href="index.html">← 뉴스 챗봇으로 돌아가기</a></div>
+  </div>
+</body>
+</html>
